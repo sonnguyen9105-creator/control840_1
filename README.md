@@ -1,5 +1,5 @@
 # Large file, split into parts
-1. use winrar as bellow one
+1. use WinRAR as bellow one
 Please use https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe
 
 2. Go to this url to download
